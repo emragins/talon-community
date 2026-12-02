@@ -1,0 +1,15 @@
+list: user.system_paths
+hostname: CHARIZARD
+-
+user: C:\Users\eve
+profile: C:\Users\eve
+desktop: C:\Users\eve\Desktop
+desk: C:\Users\eve\Desktop
+documents: C:\Users\eve\Documents
+docks: C:\Users\eve\Documents
+downloads: C:\Users\eve\Downloads
+music: C:\Users\eve\Music
+pictures: C:\Users\eve\Pictures
+videos: C:\Users\eve\Videos
+talon home: C:\Users\eve\AppData\Roaming\talon
+talon user: C:\Users\eve\AppData\Roaming\talon\user
